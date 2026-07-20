@@ -22,9 +22,9 @@ The project is developed incrementally, checkpoint by checkpoint. Each checkpoin
 | # | Checkpoint | Branch | Status |
 |---|------------|--------|--------|
 | 1 | Project structure + Entity design + Docker/env setup | `checkpoint-1-project-setup-entity` | ✅ Done |
-| 2 | Layered architecture (Controller → Service → Repository) + DTOs | `checkpoint-2-layered-architecture-dto` | ⏳ Pending |
+| 2 | Layered architecture (Controller → Service → Repository) + DTOs | `checkpoint-2-layered-architecture-dto` | ✅ Done |
 | 3 | Full CRUD endpoints (GET/POST/PUT/DELETE) | `checkpoint-3-crud-endpoints` | ⏳ Pending |
-| 4 | Validation + centralized exception handling | `checkpoint-4-validation-exception-handling` | ⏳ Pending |
+| 4 | Validation + centralized exception handling | `checkpoint-4-validation-exception-handling` | ✅ Done |
 | 5 | Pagination & sorting | `checkpoint-5-pagination-sorting` | ⏳ Pending |
 | 6 | Swagger / OpenAPI documentation | `checkpoint-6-swagger` | ⏳ Pending |
 | 7 | Unit / integration testing (service layer) | `checkpoint-7-testing` | ⏳ Pending |
